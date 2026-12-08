@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-08T21:45:41.303Z",
+ "generated": "2026-12-08T23:02:18.582Z",
  "patch": "16.23",
  "ddragon": "16.24.1",
  "minGames": 100,
  "inputs": {
   "ddragon": "16.24.1",
-  "builds": "16.23 2026-11-24T22:20:11.395Z",
+  "builds": "16.23 2026-12-08T23:01:57.548Z",
   "counters": "16.21 2026-11-10",
   "meta": "26.22 2026-11-08"
  },
- "source": "builds.json (2973 parties Challenger + Grandmaster + Master, euw1 + kr), counters.json (Lolalytics Émeraude+, patch 16.21), meta.json (26.22)",
+ "source": "builds.json (5473 parties Challenger + Grandmaster + Master, euw1 + kr), counters.json (Lolalytics Émeraude+, patch 16.21), meta.json (26.22)",
  "drafts": [
   {
    "playstyle": "Full engage",
    "winCondition": "Forcer les combats à 5 autour des objectifs avec plusieurs engages",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 56.1 %.",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 56 %.",
    "champions": [
     {
      "id": "Camille",
@@ -22,13 +22,13 @@
      "role": "top"
     },
     {
-     "id": "JarvanIV",
-     "name": "Jarvan IV",
+     "id": "Nidalee",
+     "name": "Nidalee",
      "role": "jungle"
     },
     {
-     "id": "Taliyah",
-     "name": "Taliyah",
+     "id": "Galio",
+     "name": "Galio",
      "role": "mid"
     },
     {
@@ -44,91 +44,37 @@
    ],
    "composition": {
     "TOP": "Camille",
-    "JUNGLE": "Jarvan IV",
-    "MID": "Taliyah",
+    "JUNGLE": "Nidalee",
+    "MID": "Galio",
     "ADC": "Xayah",
     "SUPPORT": "Alistar"
    },
-   "winRate": 56.1,
-   "draftScore": 91,
+   "winRate": 56,
+   "draftScore": 90,
    "synergies": [
-    "Xayah + Alistar : 75 % de victoires ensemble (24 parties)",
-    "Alistar + Taliyah : 62 % de victoires ensemble (73 parties)"
+    "Xayah + Alistar : 66 % de victoires ensemble (44 parties)",
+    "Nidalee + Camille : 69 % de victoires ensemble (42 parties)",
+    "Nidalee + Alistar : 61 % de victoires ensemble (87 parties)"
    ],
    "strengths": [
-    "Plusieurs engages : Camille, Jarvan IV, Alistar",
-    "Frontline solide : Jarvan IV, Alistar",
+    "Plusieurs engages : Camille, Galio, Alistar",
+    "Frontline solide : Galio, Alistar",
     "Dégâts mixtes : difficile à itemiser pour l'adversaire"
    ],
    "weaknesses": [
-    "Pas de faiblesse structurelle nette : la différence se fera sur l'exécution"
+    "À garder pour la fin de draft (facile à contrer) : Nidalee"
    ],
-   "score": 23.4,
+   "score": 25.6,
    "patch": "16.23"
   },
   {
    "playstyle": "Protéger le carry",
    "winCondition": "Mettre l'ADC en sécurité en teamfight et le laisser faire les dégâts",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 56.4 %.",
-   "champions": [
-    {
-     "id": "Darius",
-     "name": "Darius",
-     "role": "top"
-    },
-    {
-     "id": "Zyra",
-     "name": "Zyra",
-     "role": "jungle"
-    },
-    {
-     "id": "Orianna",
-     "name": "Orianna",
-     "role": "mid"
-    },
-    {
-     "id": "Kaisa",
-     "name": "Kai'Sa",
-     "role": "adc"
-    },
-    {
-     "id": "Nami",
-     "name": "Nami",
-     "role": "support"
-    }
-   ],
-   "composition": {
-    "TOP": "Darius",
-    "JUNGLE": "Zyra",
-    "MID": "Orianna",
-    "ADC": "Kai'Sa",
-    "SUPPORT": "Nami"
-   },
-   "winRate": 56.4,
-   "draftScore": 80,
-   "synergies": [
-    "Pas de paire mesurée sur assez de parties : synergie estimée par les profils"
-   ],
-   "strengths": [
-    "Contrôle de zone : Zyra, Orianna",
-    "Dégâts mixtes : difficile à itemiser pour l'adversaire",
-    "Zyra (Jungle) : 61 % sur 159 parties au patch"
-   ],
-   "weaknesses": [
-    "Peu d'engage : il faut attendre les erreurs adverses",
-    "À garder pour la fin de draft (facile à contrer) : Darius"
-   ],
-   "score": 21.6,
-   "patch": "16.23"
-  },
-  {
-   "playstyle": "Poke & siège",
-   "winCondition": "User l'adversaire à distance avant chaque objectif, puis assiéger les tours",
    "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 56.9 %.",
    "champions": [
     {
-     "id": "Kennen",
-     "name": "Kennen",
+     "id": "Jax",
+     "name": "Jax",
      "role": "top"
     },
     {
@@ -142,8 +88,8 @@
      "role": "mid"
     },
     {
-     "id": "Yunara",
-     "name": "Yunara",
+     "id": "Aphelios",
+     "name": "Aphelios",
      "role": "adc"
     },
     {
@@ -153,46 +99,48 @@
     }
    ],
    "composition": {
-    "TOP": "Kennen",
+    "TOP": "Jax",
     "JUNGLE": "Zyra",
     "MID": "Taliyah",
-    "ADC": "Yunara",
+    "ADC": "Aphelios",
     "SUPPORT": "Lulu"
    },
    "winRate": 56.9,
    "draftScore": 86,
    "synergies": [
-    "Yunara + Lulu : 55 % de victoires ensemble (202 parties)"
+    "Aphelios + Lulu : 70 % de victoires ensemble (20 parties)",
+    "Jax + Taliyah : 61 % de victoires ensemble (51 parties)"
    ],
    "strengths": [
-    "Engage fiable : Kennen",
     "Contrôle de zone : Zyra, Taliyah",
-    "Taliyah (Mid) : 63 % sur 166 parties au patch"
+    "Dégâts mixtes : difficile à itemiser pour l'adversaire",
+    "Taliyah (Mid) : 59 % sur 297 parties au patch"
    ],
    "weaknesses": [
-    "Pas de vraie frontline : attention aux combats longs"
+    "Peu d'engage : il faut attendre les erreurs adverses",
+    "À garder pour la fin de draft (facile à contrer) : Aphelios"
    ],
-   "score": 23.1,
+   "score": 23,
    "patch": "16.23"
   },
   {
-   "playstyle": "Pick & catch",
-   "winCondition": "Attraper une cible isolée grâce à la vision, puis jouer l'objectif en surnombre",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 54.7 %.",
+   "playstyle": "Poke & siège",
+   "winCondition": "User l'adversaire à distance avant chaque objectif, puis assiéger les tours",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 56 %.",
    "champions": [
     {
-     "id": "Fiora",
-     "name": "Fiora",
+     "id": "Kennen",
+     "name": "Kennen",
      "role": "top"
     },
     {
-     "id": "Elise",
-     "name": "Elise",
+     "id": "RekSai",
+     "name": "Rek'Sai",
      "role": "jungle"
     },
     {
-     "id": "Aurora",
-     "name": "Aurora",
+     "id": "Orianna",
+     "name": "Orianna",
      "role": "mid"
     },
     {
@@ -201,38 +149,38 @@
      "role": "adc"
     },
     {
-     "id": "Leona",
-     "name": "Leona",
+     "id": "Elise",
+     "name": "Elise",
      "role": "support"
     }
    ],
    "composition": {
-    "TOP": "Fiora",
-    "JUNGLE": "Elise",
-    "MID": "Aurora",
+    "TOP": "Kennen",
+    "JUNGLE": "Rek'Sai",
+    "MID": "Orianna",
     "ADC": "Kai'Sa",
-    "SUPPORT": "Leona"
+    "SUPPORT": "Elise"
    },
-   "winRate": 54.7,
-   "draftScore": 83,
+   "winRate": 56,
+   "draftScore": 87,
    "synergies": [
-    "Kai'Sa + Leona : 70 % de victoires ensemble (20 parties)"
+    "Kai'Sa + Elise : 67 % de victoires ensemble (21 parties)"
    ],
    "strengths": [
-    "Engage fiable : Leona",
-    "Contrôle de zone : Aurora",
+    "Engage fiable : Kennen",
+    "Contrôle de zone : Orianna",
     "Dégâts mixtes : difficile à itemiser pour l'adversaire"
    ],
    "weaknesses": [
     "Pas de faiblesse structurelle nette : la différence se fera sur l'exécution"
    ],
-   "score": 20.6,
+   "score": 23.4,
    "patch": "16.23"
   },
   {
-   "playstyle": "Plongée",
-   "winCondition": "Plonger sur les carries adverses dès que les contrôles sont disponibles",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 53.2 %.",
+   "playstyle": "Pick & catch",
+   "winCondition": "Attraper une cible isolée grâce à la vision, puis jouer l'objectif en surnombre",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 56.7 %.",
    "champions": [
     {
      "id": "Fiora",
@@ -240,170 +188,8 @@
      "role": "top"
     },
     {
-     "id": "Nidalee",
-     "name": "Nidalee",
-     "role": "jungle"
-    },
-    {
-     "id": "Yone",
-     "name": "Yone",
-     "role": "mid"
-    },
-    {
-     "id": "Aphelios",
-     "name": "Aphelios",
-     "role": "adc"
-    },
-    {
-     "id": "Rell",
-     "name": "Rell",
-     "role": "support"
-    }
-   ],
-   "composition": {
-    "TOP": "Fiora",
-    "JUNGLE": "Nidalee",
-    "MID": "Yone",
-    "ADC": "Aphelios",
-    "SUPPORT": "Rell"
-   },
-   "winRate": 53.2,
-   "draftScore": 75,
-   "synergies": [
-    "Nidalee + Yone : 63 % de victoires ensemble (43 parties)"
-   ],
-   "strengths": [
-    "Plusieurs engages : Yone, Rell",
-    "Dégâts mixtes : difficile à itemiser pour l'adversaire",
-    "Fiora (Top) : 58 % sur 184 parties au patch"
-   ],
-   "weaknesses": [
-    "À garder pour la fin de draft (facile à contrer) : Nidalee, Aphelios"
-   ],
-   "score": 18.1,
-   "patch": "16.23"
-  },
-  {
-   "playstyle": "Scaling",
-   "winCondition": "Survivre à la phase de lane puis gagner les combats de fin de partie",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 52.2 %.",
-   "champions": [
-    {
-     "id": "Jax",
-     "name": "Jax",
-     "role": "top"
-    },
-    {
-     "id": "MonkeyKing",
-     "name": "Wukong",
-     "role": "jungle"
-    },
-    {
-     "id": "Viktor",
-     "name": "Viktor",
-     "role": "mid"
-    },
-    {
-     "id": "Zeri",
-     "name": "Zeri",
-     "role": "adc"
-    },
-    {
-     "id": "Senna",
-     "name": "Senna",
-     "role": "support"
-    }
-   ],
-   "composition": {
-    "TOP": "Jax",
-    "JUNGLE": "Wukong",
-    "MID": "Viktor",
-    "ADC": "Zeri",
-    "SUPPORT": "Senna"
-   },
-   "winRate": 52.2,
-   "draftScore": 73,
-   "synergies": [
-    "Pas de paire mesurée sur assez de parties : synergie estimée par les profils"
-   ],
-   "strengths": [
-    "Engage fiable : Wukong",
-    "Contrôle de zone : Viktor",
-    "Frontline solide : Jax, Wukong"
-   ],
-   "weaknesses": [
-    "À garder pour la fin de draft (facile à contrer) : Viktor"
-   ],
-   "score": 14.2,
-   "patch": "16.23"
-  },
-  {
-   "playstyle": "Tempo early",
-   "winCondition": "Prendre l'avance avant 15 minutes (plaques, drakes, larves) et finir vite",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 52.8 %.",
-   "champions": [
-    {
-     "id": "Malphite",
-     "name": "Malphite",
-     "role": "top"
-    },
-    {
-     "id": "XinZhao",
-     "name": "Xin Zhao",
-     "role": "jungle"
-    },
-    {
-     "id": "Sylas",
-     "name": "Sylas",
-     "role": "mid"
-    },
-    {
-     "id": "Draven",
-     "name": "Draven",
-     "role": "adc"
-    },
-    {
-     "id": "Nami",
-     "name": "Nami",
-     "role": "support"
-    }
-   ],
-   "composition": {
-    "TOP": "Malphite",
-    "JUNGLE": "Xin Zhao",
-    "MID": "Sylas",
-    "ADC": "Draven",
-    "SUPPORT": "Nami"
-   },
-   "winRate": 52.8,
-   "draftScore": 77,
-   "synergies": [
-    "Pas de paire mesurée sur assez de parties : synergie estimée par les profils"
-   ],
-   "strengths": [
-    "Engage fiable : Malphite",
-    "Frontline solide : Malphite, Xin Zhao",
-    "Dégâts mixtes : difficile à itemiser pour l'adversaire"
-   ],
-   "weaknesses": [
-    "À garder pour la fin de draft (facile à contrer) : Draven"
-   ],
-   "score": 14.6,
-   "patch": "16.23"
-  },
-  {
-   "playstyle": "Compo équilibrée",
-   "winCondition": "Full Engage — Jouer les objectifs avec une compo complète : engage, frontline, dégâts mixtes",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 56.7 %.",
-   "champions": [
-    {
-     "id": "Darius",
-     "name": "Darius",
-     "role": "top"
-    },
-    {
-     "id": "Viego",
-     "name": "Viego",
+     "id": "Ekko",
+     "name": "Ekko",
      "role": "jungle"
     },
     {
@@ -412,8 +198,8 @@
      "role": "mid"
     },
     {
-     "id": "Xayah",
-     "name": "Xayah",
+     "id": "Yasuo",
+     "name": "Yasuo",
      "role": "adc"
     },
     {
@@ -423,135 +209,355 @@
     }
    ],
    "composition": {
-    "TOP": "Darius",
-    "JUNGLE": "Viego",
+    "TOP": "Fiora",
+    "JUNGLE": "Ekko",
     "MID": "Taliyah",
-    "ADC": "Xayah",
+    "ADC": "Yasuo",
     "SUPPORT": "Alistar"
    },
    "winRate": 56.7,
-   "draftScore": 92,
+   "draftScore": 84,
    "synergies": [
-    "Xayah + Alistar : 75 % de victoires ensemble (24 parties)",
-    "Alistar + Taliyah : 62 % de victoires ensemble (73 parties)"
+    "Alistar + Yasuo : 60 % de victoires ensemble (65 parties)",
+    "Alistar + Ekko : 67 % de victoires ensemble (52 parties)",
+    "Alistar + Taliyah : 59 % de victoires ensemble (132 parties)"
    ],
    "strengths": [
     "Engage fiable : Alistar",
-    "Contrôle de zone : Taliyah",
-    "Frontline solide : Darius, Alistar"
-   ],
-   "weaknesses": [
-    "À garder pour la fin de draft (facile à contrer) : Darius"
-   ],
-   "score": 19.1,
-   "patch": "16.23"
-  },
-  {
-   "playstyle": "Full engage",
-   "winCondition": "Forcer les combats à 5 autour des objectifs avec plusieurs engages",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 51.5 %.",
-   "champions": [
-    {
-     "id": "KSante",
-     "name": "K'Santé",
-     "role": "top"
-    },
-    {
-     "id": "Hecarim",
-     "name": "Hecarim",
-     "role": "jungle"
-    },
-    {
-     "id": "Zoe",
-     "name": "Zoé",
-     "role": "mid"
-    },
-    {
-     "id": "Jhin",
-     "name": "Jhin",
-     "role": "adc"
-    },
-    {
-     "id": "Rakan",
-     "name": "Rakan",
-     "role": "support"
-    }
-   ],
-   "composition": {
-    "TOP": "K'Santé",
-    "JUNGLE": "Hecarim",
-    "MID": "Zoé",
-    "ADC": "Jhin",
-    "SUPPORT": "Rakan"
-   },
-   "winRate": 51.5,
-   "draftScore": 76,
-   "synergies": [
-    "Jhin + Rakan : 64 % de victoires ensemble (22 parties)"
-   ],
-   "strengths": [
-    "Plusieurs engages : K'Santé, Hecarim, Rakan",
-    "Frontline solide : K'Santé, Hecarim",
+    "Contrôle de zone : Taliyah, Yasuo",
     "Dégâts mixtes : difficile à itemiser pour l'adversaire"
    ],
    "weaknesses": [
     "Pas de faiblesse structurelle nette : la différence se fera sur l'exécution"
    ],
-   "score": 11.6,
+   "score": 25.4,
+   "patch": "16.23"
+  },
+  {
+   "playstyle": "Plongée",
+   "winCondition": "Plonger sur les carries adverses dès que les contrôles sont disponibles",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 56.3 %.",
+   "champions": [
+    {
+     "id": "Camille",
+     "name": "Camille",
+     "role": "top"
+    },
+    {
+     "id": "Nidalee",
+     "name": "Nidalee",
+     "role": "jungle"
+    },
+    {
+     "id": "Qiyana",
+     "name": "Qiyana",
+     "role": "mid"
+    },
+    {
+     "id": "Velkoz",
+     "name": "Vel'Koz",
+     "role": "adc"
+    },
+    {
+     "id": "Rell",
+     "name": "Rell",
+     "role": "support"
+    }
+   ],
+   "composition": {
+    "TOP": "Camille",
+    "JUNGLE": "Nidalee",
+    "MID": "Qiyana",
+    "ADC": "Vel'Koz",
+    "SUPPORT": "Rell"
+   },
+   "winRate": 56.3,
+   "draftScore": 80,
+   "synergies": [
+    "Rell + Vel'Koz : 70 % de victoires ensemble (23 parties)",
+    "Nidalee + Camille : 69 % de victoires ensemble (42 parties)",
+    "Rell + Qiyana : 59 % de victoires ensemble (58 parties)"
+   ],
+   "strengths": [
+    "Plusieurs engages : Camille, Rell",
+    "Dégâts mixtes : difficile à itemiser pour l'adversaire",
+    "Nidalee (Jungle) : 55 % sur 565 parties au patch"
+   ],
+   "weaknesses": [
+    "À garder pour la fin de draft (facile à contrer) : Nidalee"
+   ],
+   "score": 25.3,
+   "patch": "16.23"
+  },
+  {
+   "playstyle": "Scaling",
+   "winCondition": "Survivre à la phase de lane puis gagner les combats de fin de partie",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 53.6 %.",
+   "champions": [
+    {
+     "id": "Darius",
+     "name": "Darius",
+     "role": "top"
+    },
+    {
+     "id": "Diana",
+     "name": "Diana",
+     "role": "jungle"
+    },
+    {
+     "id": "Jayce",
+     "name": "Jayce",
+     "role": "mid"
+    },
+    {
+     "id": "Jinx",
+     "name": "Jinx",
+     "role": "adc"
+    },
+    {
+     "id": "Senna",
+     "name": "Senna",
+     "role": "support"
+    }
+   ],
+   "composition": {
+    "TOP": "Darius",
+    "JUNGLE": "Diana",
+    "MID": "Jayce",
+    "ADC": "Jinx",
+    "SUPPORT": "Senna"
+   },
+   "winRate": 53.6,
+   "draftScore": 77,
+   "synergies": [
+    "Pas de paire mesurée sur assez de parties : synergie estimée par les profils"
+   ],
+   "strengths": [
+    "Engage fiable : Diana",
+    "Jayce (Mid) : 60 % sur 122 parties au patch"
+   ],
+   "weaknesses": [
+    "À garder pour la fin de draft (facile à contrer) : Darius"
+   ],
+   "score": 16.7,
+   "patch": "16.23"
+  },
+  {
+   "playstyle": "Tempo early",
+   "winCondition": "Prendre l'avance avant 15 minutes (plaques, drakes, larves) et finir vite",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 53.7 %.",
+   "champions": [
+    {
+     "id": "Tryndamere",
+     "name": "Tryndamere",
+     "role": "top"
+    },
+    {
+     "id": "MonkeyKing",
+     "name": "Wukong",
+     "role": "jungle"
+    },
+    {
+     "id": "Vex",
+     "name": "Vex",
+     "role": "mid"
+    },
+    {
+     "id": "MissFortune",
+     "name": "Miss Fortune",
+     "role": "adc"
+    },
+    {
+     "id": "Nami",
+     "name": "Nami",
+     "role": "support"
+    }
+   ],
+   "composition": {
+    "TOP": "Tryndamere",
+    "JUNGLE": "Wukong",
+    "MID": "Vex",
+    "ADC": "Miss Fortune",
+    "SUPPORT": "Nami"
+   },
+   "winRate": 53.7,
+   "draftScore": 81,
+   "synergies": [
+    "Pas de paire mesurée sur assez de parties : synergie estimée par les profils"
+   ],
+   "strengths": [
+    "Engage fiable : Wukong",
+    "Dégâts mixtes : difficile à itemiser pour l'adversaire",
+    "Nami (Support) : 56 % sur 261 parties au patch"
+   ],
+   "weaknesses": [
+    "Pas de faiblesse structurelle nette : la différence se fera sur l'exécution"
+   ],
+   "score": 17,
+   "patch": "16.23"
+  },
+  {
+   "playstyle": "Compo équilibrée",
+   "winCondition": "Full Engage — Jouer les objectifs avec une compo complète : engage, frontline, dégâts mixtes",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 55.2 %.",
+   "champions": [
+    {
+     "id": "Gwen",
+     "name": "Gwen",
+     "role": "top"
+    },
+    {
+     "id": "Chogath",
+     "name": "Cho'Gath",
+     "role": "jungle"
+    },
+    {
+     "id": "Akshan",
+     "name": "Akshan",
+     "role": "mid"
+    },
+    {
+     "id": "Cassiopeia",
+     "name": "Cassiopeia",
+     "role": "adc"
+    },
+    {
+     "id": "Rell",
+     "name": "Rell",
+     "role": "support"
+    }
+   ],
+   "composition": {
+    "TOP": "Gwen",
+    "JUNGLE": "Cho'Gath",
+    "MID": "Akshan",
+    "ADC": "Cassiopeia",
+    "SUPPORT": "Rell"
+   },
+   "winRate": 55.2,
+   "draftScore": 77,
+   "synergies": [
+    "Rell + Cassiopeia : 63 % de victoires ensemble (32 parties)"
+   ],
+   "strengths": [
+    "Engage fiable : Rell",
+    "Contrôle de zone : Cassiopeia",
+    "Frontline solide : Cho'Gath, Rell"
+   ],
+   "weaknesses": [
+    "Pas de faiblesse structurelle nette : la différence se fera sur l'exécution"
+   ],
+   "score": 15,
+   "patch": "16.23"
+  },
+  {
+   "playstyle": "Full engage",
+   "winCondition": "Forcer les combats à 5 autour des objectifs avec plusieurs engages",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 54.2 %.",
+   "champions": [
+    {
+     "id": "Yone",
+     "name": "Yone",
+     "role": "top"
+    },
+    {
+     "id": "JarvanIV",
+     "name": "Jarvan IV",
+     "role": "jungle"
+    },
+    {
+     "id": "Galio",
+     "name": "Galio",
+     "role": "mid"
+    },
+    {
+     "id": "Kaisa",
+     "name": "Kai'Sa",
+     "role": "adc"
+    },
+    {
+     "id": "Elise",
+     "name": "Elise",
+     "role": "support"
+    }
+   ],
+   "composition": {
+    "TOP": "Yone",
+    "JUNGLE": "Jarvan IV",
+    "MID": "Galio",
+    "ADC": "Kai'Sa",
+    "SUPPORT": "Elise"
+   },
+   "winRate": 54.2,
+   "draftScore": 81,
+   "synergies": [
+    "Kai'Sa + Elise : 67 % de victoires ensemble (21 parties)",
+    "Jarvan IV + Galio : 63 % de victoires ensemble (32 parties)",
+    "Jarvan IV + Kai'Sa : 57 % de victoires ensemble (42 parties)"
+   ],
+   "strengths": [
+    "Plusieurs engages : Yone, Jarvan IV, Galio",
+    "Frontline solide : Jarvan IV, Galio",
+    "Dégâts mixtes : difficile à itemiser pour l'adversaire"
+   ],
+   "weaknesses": [
+    "Pas de faiblesse structurelle nette : la différence se fera sur l'exécution"
+   ],
+   "score": 20.3,
    "patch": "16.23"
   },
   {
    "playstyle": "Protéger le carry",
    "winCondition": "Mettre l'ADC en sécurité en teamfight et le laisser faire les dégâts",
-   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 52.8 %.",
+   "description": "Compo construite à partir des champions les plus solides du patch à chaque poste (parties Challenger / GM / Master) et des paires qui gagnent ensemble. Victoire estimée face à une compo moyenne : 52.5 %.",
    "champions": [
     {
-     "id": "Olaf",
-     "name": "Olaf",
+     "id": "Akali",
+     "name": "Akali",
      "role": "top"
     },
     {
-     "id": "Graves",
-     "name": "Graves",
+     "id": "Skarner",
+     "name": "Skarner",
      "role": "jungle"
     },
     {
-     "id": "Orianna",
-     "name": "Orianna",
+     "id": "Anivia",
+     "name": "Anivia",
      "role": "mid"
     },
     {
-     "id": "Aphelios",
-     "name": "Aphelios",
+     "id": "Zeri",
+     "name": "Zeri",
      "role": "adc"
     },
     {
-     "id": "Poppy",
-     "name": "Poppy",
+     "id": "Janna",
+     "name": "Janna",
      "role": "support"
     }
    ],
    "composition": {
-    "TOP": "Olaf",
-    "JUNGLE": "Graves",
-    "MID": "Orianna",
-    "ADC": "Aphelios",
-    "SUPPORT": "Poppy"
+    "TOP": "Akali",
+    "JUNGLE": "Skarner",
+    "MID": "Anivia",
+    "ADC": "Zeri",
+    "SUPPORT": "Janna"
    },
-   "winRate": 52.8,
-   "draftScore": 76,
+   "winRate": 52.5,
+   "draftScore": 80,
    "synergies": [
-    "Pas de paire mesurée sur assez de parties : synergie estimée par les profils"
+    "Zeri + Janna : 62 % de victoires ensemble (21 parties)"
    ],
    "strengths": [
-    "Engage fiable : Poppy",
-    "Contrôle de zone : Orianna",
-    "Frontline solide : Olaf, Poppy"
+    "Engage fiable : Skarner",
+    "Contrôle de zone : Anivia",
+    "Skarner (Jungle) : 53 % sur 160 parties au patch"
    ],
    "weaknesses": [
-    "À garder pour la fin de draft (facile à contrer) : Olaf, Aphelios"
+    "Pas de faiblesse structurelle nette : la différence se fera sur l'exécution"
    ],
-   "score": 14.7,
+   "score": 13.5,
    "patch": "16.23"
   }
  ]
